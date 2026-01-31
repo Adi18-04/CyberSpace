@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSpace – Interactive Web Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">CyberSpace</div>
+            <ul class="nav-menu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-toggle">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="hero" class="hero reveal">
+            <div class="hero-content">
+                <h1 class="hero-title">Welcome to CyberSpace</h1>
+                <p class="hero-subtitle">Interactive Web Experience</p>
+                <button class="cta-button">Explore Now</button>
+            </div>
+        </section>
+
+        <section id="about" class="section about reveal">
+            <h2>About CyberSpace</h2>
+            <div class="cards">
+                <div class="card reveal">
+                    <div class="card-icon">🚀</div>
+                    <h3>Innovation</h3>
+                    <p>Cutting-edge interactive experiences.</p>
+                </div>
+                <div class="card reveal">
+                    <div class="card-icon">⚡</div>
+                    <h3>Performance</h3>
+                    <p>Smooth animations without libraries.</p>
+                </div>
+                <div class="card reveal">
+                    <div class="card-icon">🎨</div>
+                    <h3>Design</h3>
+                    <p>Modern, responsive, and premium feel.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="section features reveal">
+            <h2>Features</h2>
+            <div class="feature-cards">
+                <div class="feature-card reveal" data-modal="modal1">
+                    <div class="feature-icon">👁️</div>
+                    <h3>Scroll Animations</h3>
+                    <p>Pure JS IntersectionObserver magic.</p>
+                </div>
+                <div class="feature-card reveal" data-modal="modal2">
+                    <div class="feature-icon">🌙</div>
+                    <h3>Theme Toggle</h3>
+                    <p>Light/Dark mode with localStorage.</p>
+                </div>
+                <div class="feature-card reveal" data-modal="modal3">
+                    <div class="feature-icon">✨</div>
+                    <h3>Micro-Interactions</h3>
+                    <p>Hovers, ripples, and smooth transitions.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Scroll Animations</h2>
+            <p>Sections animate when they enter the viewport using IntersectionObserver API. No libraries needed!</p>
+        </div>
+    </div>
+    <div id="modal2" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Theme Toggle</h2>
+            <p>Switch between light and dark modes. Preference saved in localStorage for persistence.</p>
+        </div>
+    </div>
+    <div id="modal3" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Micro-Interactions</h2>
+            <p>Buttons scale on hover, navbar underlines animate, cards lift on interaction.</p>
+        </div>
+    </div>
+
+    <footer class="footer reveal">
+        <p>22BCS14577 - Aaditya Singh Jamwal</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
